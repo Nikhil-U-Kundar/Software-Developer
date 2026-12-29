@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import { ArrowRight, Download, Terminal } from 'lucide-react'
+import { Download, Terminal } from 'lucide-react'
 
 const skills = [
     { name: 'React', level: 90 },
@@ -83,7 +83,7 @@ export default function HomePage() {
                 </div>
 
                 <div className="grid grid-cols-2 gap-3">
-                    {skills.map((skill, i) => (
+                    {skills.map((skill) => (
                         <div key={skill.name} className="bg-bg-card border border-bg-border rounded p-3">
                             <div className="flex justify-between items-center mb-2">
                                 <span className="font-sans text-xs text-text-primary">{skill.name}</span>

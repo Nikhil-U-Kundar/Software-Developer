@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>to-do-list</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script&family=Kanit:wght@300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="../tasks.js"></script>
+</head>
+<body data-storage="local">
+    <p class="size">📌🖊️TO DO LIST🖊️📌</p>
+    <div class="box">
+        <form class="item">
+            <input type="text" name="task" placeholder="Enter Tasks" aria-label="New task" maxlength="160" required>
+            <button type="submit" aria-label="Add task">+</button>
+        </form>
+    </div>
+    <footer>Saved in this browser. Check a task to delete it.</footer>
+</body>
+</html>

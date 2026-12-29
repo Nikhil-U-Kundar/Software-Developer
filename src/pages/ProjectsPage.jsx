@@ -4,51 +4,35 @@ import { ExternalLink, GitBranch } from 'lucide-react'
 const projects = [
     {
         id: 1,
-        title: 'EduERP // Institutional Management Platform',
-        subtitle: 'Full Lifecycle: Admission → Result',
-        tag: 'IN PROD',
+        title: 'JLT Holidays // Travel Booking Platform',
+        subtitle: 'Holiday Packages · Travel Booking',
+        tag: 'LIVE',
         problem:
-            'Engineering colleges and institutions relied on fragmented, manual processes for admissions, fee management, attendance, internal marks, and result generation — causing data inconsistencies, administrative overhead, and delayed student outcomes.',
+            'Travelers need a clear way to explore holiday packages and complete booking requests, while the team needs tools to manage packages and bookings.',
         solution:
-            'Built a comprehensive ERP system covering the entire student lifecycle: online admissions with document workflows, fee collection & receipts, attendance tracking, internal marks entry, subject-wise grade computation, and automated result generation with hall-ticket and marksheet exports.',
+            'Developed and deployed a travel booking website with holiday packages and booking flows, backed by REST APIs and a management dashboard.',
         impact:
-            'Deployed across multiple engineering and degree colleges. Reduced result processing time by 70%. Eliminated manual mark entry errors. Covers 5000+ students across institutions.',
-        tech: ['React', 'Node.js', 'PostgreSQL', 'Express'],
+            'The production site presents holiday packages and supports customer booking flows, with admin tools for package and booking management.',
+        tech: ['React', 'TypeScript', 'Node.js', 'Express', 'PostgreSQL'],
         role: 'FULL-STACK',
-        github: '#',
-        live: '#',
+        github: null,
+        live: 'https://jilitholidays.com/',
     },
     {
         id: 2,
-        title: 'EduERP // Design & Examination Module',
-        subtitle: 'Marks · Grades · Hall Tickets',
-        tag: 'STAGE: V2 →',
+        title: 'General Store // E-Commerce Website',
+        subtitle: 'MERN Stack · Online Store',
+        tag: 'LIVE',
         problem:
-            'Examination departments lacked a unified tool to manage subject allocations, internal/external mark schemes, design-marks tracking for departmental projects, and automated result computation adhering to university regulations.',
+            'A general store needs an online shopping experience for browsing products, managing a cart, checking out, and tracking orders.',
         solution:
-            'Designed a modular examination engine with configurable mark schemes (CIA, semester exams, design marks), grace-mark rules, arrear tracking, and one-click PDF generation for hall tickets, mark statements, and consolidated result sheets.',
+            'Developed and deployed an e-commerce website with product catalog, shopping cart, checkout, user authentication, payment integration, and an admin dashboard.',
         impact:
-            'Exam result turnaround reduced from weeks to hours. Design-mark workflows now digital. Hall ticket generation automated for 3000+ students per cycle.',
-        tech: ['React', 'Python', 'FastAPI', 'PostgreSQL'],
+            'The production store supports the customer purchase flow and provides inventory management and order tracking for administrators.',
+        tech: ['MongoDB', 'Express', 'React', 'Node.js'],
         role: 'FULL-STACK',
-        github: '#',
-        live: '#',
-    },
-    {
-        id: 3,
-        title: 'Project LLM // Intelligent Domain Assistant',
-        subtitle: 'Context-Aware Reasoning Engine',
-        tag: 'IN DEV',
-        problem:
-            'Institutions and teams lacked an intelligent assistant capable of accurate domain-specific reasoning — existing LLM integrations produced generic, hallucinated outputs with no grounding in institutional context or structured data.',
-        solution:
-            'Building a fine-tuned LLM pipeline with RAG (Retrieval-Augmented Generation) over institutional knowledge bases. Implemented a streaming SSE interface, function-calling for structured data queries, and a React dashboard for real-time interaction and model configuration.',
-        impact:
-            'Query accuracy over domain data improved significantly vs. off-the-shelf GPT. Response latency under 2s for 95% of queries. Modular design supports plug-in of new knowledge bases.',
-        tech: ['Python', 'FastAPI', 'React', 'PostgreSQL', 'LangChain'],
-        role: 'FULL-STACK',
-        github: '#',
-        live: null,
+        github: null,
+        live: 'https://srinidhi.store/',
     },
 ]
 
@@ -136,11 +120,11 @@ export default function ProjectsPage() {
                                 {expanded === project.id ? '← COLLAPSE' : 'VIEW MORE →'}
                             </button>
                             <div className="flex gap-3">
-                                <a href={project.github} className="text-text-muted hover:text-text-primary transition-colors">
+                                {project.github && project.github !== '#' && <a href={project.github} aria-label={`View ${project.title} source code`} target="_blank" rel="noreferrer" className="text-text-muted hover:text-text-primary transition-colors">
                                     <GitBranch size={13} />
-                                </a>
+                                </a>}
                                 {project.live && (
-                                    <a href={project.live} className="text-text-muted hover:text-text-primary transition-colors">
+                                    <a href={project.live} aria-label={`Visit ${project.title}`} target="_blank" rel="noreferrer" className="text-text-muted hover:text-text-primary transition-colors">
                                         <ExternalLink size={13} />
                                     </a>
                                 )}
