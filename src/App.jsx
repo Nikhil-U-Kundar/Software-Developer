@@ -81,7 +81,6 @@ function Navigation({ active }) {
             <span className="chapter-strip-count">{String(active + 1).padStart(2, '0')} / {String(chapters.length).padStart(2, '0')}</span>
             <i className="chapter-strip-divider" />
             <strong>{chapters[active]?.label}</strong>
-            <button type="button" className="chapter-strip-menu" onClick={() => setOpen((value) => !value)} aria-expanded={open}>Chapters <span>⌄</span></button>
             <div className="chapter-strip-progress" aria-hidden="true">{chapters.map((chapter, index) => <i key={chapter.id} className={index === active ? 'is-current' : ''} />)}</div>
         </div>
         <nav className={`chapter-nav ${open ? 'nav-open' : ''}`} aria-label="Story chapters">{links}</nav>
