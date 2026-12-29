@@ -1,3 +1,4 @@
+/* eslint-disable react/prop-types */
 import { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
 
@@ -32,6 +33,7 @@ function NavLinks({ onNavigate, className = '' }) {
         </div>
     );
 }
+
 
 export default function Header() {
     const [menuOpen, setMenuOpen] = useState(false);

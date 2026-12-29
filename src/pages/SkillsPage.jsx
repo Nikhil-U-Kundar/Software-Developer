@@ -103,7 +103,7 @@ export default function SkillsPage() {
             <div className="glow-line my-6" />
             <div className="bg-bg-card border border-bg-border rounded-lg p-4">
                 <span className="font-sans text-[10px] tracking-[0.2em] text-accent-primary block mb-2">
-          // THE MINDSET
+                    {'// THE MINDSET'}
                 </span>
                 <p className="font-sans text-xs text-text-secondary leading-relaxed">
                     Every tool in this arsenal was chosen with intention. I believe in mastering

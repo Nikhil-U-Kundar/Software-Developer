@@ -1,19 +1,44 @@
-import { Briefcase, MapPin, Calendar } from 'lucide-react'
+import { MapPin, Calendar } from 'lucide-react'
 
 const experiences = [
     {
         company: 'Inunity Pvt Ltd',
         role: 'Software Engineer',
         duration: 'May 2025 – Present',
-        location: 'Mangalore, Karnataka, India',
+        location: 'Mangalore, India · On-site',
         type: 'Full-time',
-        description:
-            'Building and maintaining full-stack web applications — React and TypeScript on the frontend with MUI and Tailwind CSS, Go services on the backend, and PostgreSQL for data persistence.',
-        tech: ['React', 'TypeScript', 'JavaScript', 'TailwindCSS', 'MUI', 'Go', 'PostgreSQL'],
+        description: 'Building and maintaining full-stack features for InUnity’s ERP and LMS platforms.',
+        tech: ['Go', 'PostgreSQL', 'TypeScript', 'React', 'ERP', 'LMS'],
         achievements: [
-            'Develop responsive UIs with React, MUI, and Tailwind CSS aligned with product requirements',
-            'Build and integrate REST APIs in Go with PostgreSQL for reliable data workflows',
-            'Ship type-safe features across the stack using TypeScript on the frontend and structured Go services',
+            'Build and maintain full-stack features: backend services in Go and PostgreSQL, and front-end interfaces in TypeScript with Vite.',
+            'Own features end to end from API design through deployment, partnering with a cross-functional engineering team.',
+            'Diagnose and resolve production issues, improving service reliability and performance.',
+        ],
+    },
+    {
+        company: 'InUnity Private Limited — Innovation for Community',
+        role: 'Software Developer Intern',
+        duration: 'Feb 2025 – Apr 2025',
+        location: 'Mangalore, India · Hybrid',
+        type: 'Internship',
+        description: 'Contributed to backend development and delivery of production-ready code.',
+        tech: ['Go', 'Backend', 'API Development', 'Code Review'],
+        achievements: [
+            'Built backend components in Go, taking features from specification to production-ready code under senior engineering guidance.',
+            'Resolved bugs and delivered feature enhancements that earned a full-time offer as a Software Developer.',
+        ],
+    },
+    {
+        company: 'Heraizen',
+        role: 'UI Developer Intern',
+        duration: 'Jan 2025 – Feb 2025',
+        location: 'Bangalore, India · Remote',
+        type: 'Internship',
+        description: 'Developed responsive user interfaces from design mockups.',
+        tech: ['JavaScript', 'Angular', 'Responsive UI', 'Cross-browser'],
+        achievements: [
+            'Translated design mockups into responsive, cross-browser UI components using JavaScript and Angular.',
+            'Partnered with design and engineering to deliver the handoff from mockup to shipped interface.',
         ],
     },
 ]
@@ -95,15 +120,16 @@ export default function WorkPage() {
                 <div className="absolute top-0 left-0 w-1 h-full bg-gradient-to-b from-accent-primary via-progress-fill to-transparent opacity-80" />
                 <div className="pl-3">
                     <h3 className="font-sans text-sm font-semibold text-text-primary">
-                        B.Tech in Computer Science
+                        B.Tech, Computer Science & Engineering — CGPA 9.28/10
                     </h3>
-                    <p className="font-sans text-xs text-accent-primary mb-1">Srinivas University,Mukka,Mangalore</p>
+                    <p className="font-sans text-xs text-accent-primary mb-1">Srinivas University Institute of Engineering and Technology · Mukkā, Mangalore</p>
                     <span className="flex items-center gap-1 font-sans text-[10px] text-text-muted">
                         <Calendar size={9} />
                         2021 – 2025
                     </span>
                     <p className="font-sans text-xs text-text-secondary mt-2">
-                    Graduated with a CGPA of 9+.
+                    Pre-University: 82% (2019 – 2021) · Hindu PU College, Shirva, Udupi<br />
+                    SSLC: 83.5% (2018 – 2019) · Mahalakshmi English Medium School, Uchila, Udupi
                     </p>
                 </div>
             </div>
